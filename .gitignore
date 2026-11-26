@@ -1,0 +1,45 @@
+*.log
+.DS_Store
+.env
+.env.backup
+.env.production
+.phpactor.json
+.phpunit.result.cache
+/.fleet
+/.idea
+/.nova
+/.phpunit.cache
+/.vscode
+/.zed
+/auth.json
+/node_modules
+/public/build
+/public/hot
+/public/storage
+/storage/*.key
+/storage/pail
+/vendor
+Homestead.json
+Homestead.yaml
+Thumbs.db
+
+# Database lokal
+/database/database.sqlite
+
+# Data Face Recognition
+/public/dataset/
+/embeddings.json
+/public/embeddings.json
+
+# File sementara dan data lokal
+/storage/logs/*
+/storage/framework/sessions/*
+/storage/framework/views/*
+/storage/app/training_progress.json
+
+# File cache sementara
+/bootstrap/cache/*.tmp
+
+# Face Recognition generated files
+embeddings.npz
+face_classifier.pkl
